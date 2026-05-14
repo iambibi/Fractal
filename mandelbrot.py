@@ -54,8 +54,8 @@ largeur, hauteur = 500, 500
 max_iter = 500
 
 # recarder l'image
-x_min, x_max = -4, 2
-y_min, y_max = -3, 3
+x_min, x_max = -2, 1
+y_min, y_max = -1.5, 1.5
 
 # création de l'image
 image = [[0] * largeur for _ in range(hauteur)]
